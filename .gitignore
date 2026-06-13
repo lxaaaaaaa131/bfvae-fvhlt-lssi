@@ -1,0 +1,44 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Python cache/envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated experiment outputs
+results/
+**/results/
+**/aligned_results/
+**/aligned_results_*/
+**/fvhlt_analysis/
+**/dbsr_analysis/
+**/heatmaps/
+**/checkpoints/
+**/checkpoint_epoch_*/
+**/final_model/
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# Large arrays and generated figures/tables
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Logs
+*.log
+wandb/
+runs/
